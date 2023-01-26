@@ -21,6 +21,7 @@ Symphonify, a Spotify clone, is a music and media streaming platform for artists
 * Users can search for playlists, songs, or artists
 
 ## 6. Follow Other Playlists
+* Users can view/follow playlists created by other users
 
 ## 7. Production README 
 
