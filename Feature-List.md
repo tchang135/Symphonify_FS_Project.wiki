@@ -10,7 +10,7 @@ Symphonify, a Spotify clone, is a music and media streaming platform for artists
 * Users are prohibited from using certain features unless they are logged in 
 
 ## 3. Static Media Bar/Audio Play 
-* Media bar at the bottom won't change as the user goes through the website
+* Media bar at the bottom will not rerender as the user goes through the website
 * Currently playing song will continue to play until the user manually pauses, or changes the song
 
 ## 4. Playlist CRUD/ Song CRUD
