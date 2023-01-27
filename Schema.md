@@ -1,6 +1,6 @@
 # Postgres Database Schema 
 
-## `Users`
+## `users`
 | column name     | data type | details                   |
 |-----------------|   :---:   |---------------------------|
 | `id`             |   bigint   | not null, primary key     |
@@ -20,16 +20,25 @@
 * `has_many likes` 
 * `has_many playlists`
 
-## `Songs`
+## `songs`
 | column name | data type | details               |
 |-------------|:---:|-----------------------|
 | `id`          | bigint    | not null, primary key |
 | `album_id`    | integer   | foreign key           |
+| `artist_id`   | integer   | not null, foreign key |
 | `title`       | string    | not null, indexed     |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
-## `Playlists`
+* index on `title` 
+* `artist_id` references `artists`
+* `album_id` references `albums`
+* `belongs_to users` 
+* `belongs_to playlists`
+* `belongs_to artists` 
+* `belongs_to albums`
+
+## `playlists`
 | column name | data type | details                        |
 |-------------|:---:|--------------------------------|
 | `id`          | bigint    | not null, primary key          |
@@ -39,7 +48,7 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-## `Likes`
+## `likes`
 | column name | data type | details                        |
 |-------------|:---:|--------------------------------|
 | `id`          | bigint    | not null, primary key          |
@@ -49,7 +58,7 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-## `Artists`
+## `artists`
 | column name | data type | details               |
 |-------------|:---:|-----------------------|
 | `id`          |   bigint  | not null, primary key |
@@ -58,7 +67,7 @@
 | `created_at`  |  datetime | not null              |
 | `updated_at`  |  datetime | not null              |
 
-## `Albums`
+## `albums`
 | column name    | data type | details                        |
 |----------------|:---:|--------------------------------|
 | `id`             | bigint    | not null, primary key          |
