@@ -54,8 +54,8 @@
 * index on `title` 
 * `author_id` references `artists` 
 * `belongs_to user`
-* `has_many songs' 
-* `has_many likes' 
+* `has_many songs`
+* `has_many likes` 
 
 ## `likes`
 | column name | data type | details                        |
@@ -69,6 +69,7 @@
 
 * index on `liker_id` 
 * index on `media_id` 
+* `[:liker_id, :media_id] unique: true`
 * `liker_id` references `users` 
 * `media_id` references `[songs, playlists, albums]`
 * `belongs_to user` 
@@ -100,3 +101,9 @@
 | `published_date` | string    | not null                       |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
+
+* index on `title` 
+* index on `artist_id, unique: true`
+* `artist_id` references `artists` 
+* `belong_to artist`
+* `has_many likes`
