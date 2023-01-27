@@ -22,3 +22,11 @@
 ## `Artists`
 
 ## `Albums`
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| id             | bigint    | not null, primary key          |
+| title          | string    | not null, indexed              |
+| artist_id      | integer   | not null, foreign key, indexed |
+| published_date | string    | not null                       |
+| created_at     | datetime  | not null                       |
+| updated_at     | datetime  | not null                       |
