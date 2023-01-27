@@ -25,12 +25,13 @@
 |-------------|:---:|-----------------------|
 | `id`          | bigint    | not null, primary key |
 | `album_id`    | integer   | foreign key           |
-| `artist_id`   | integer   | not null, foreign key |
+| `artist_id`   | integer   | not null, indexed, foreign key |
 | `title`       | string    | not null, indexed     |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
 * index on `title` 
+* index on `artist_id`
 * `artist_id` references `artists`
 * `album_id` references `albums`
 * `belongs_to users` 
