@@ -15,7 +15,7 @@
 
 ## `Songs`
 | column name | data type | details               |
-|-------------|-----------|-----------------------|
+|-------------|:---:|-----------------------|
 | `id`          | bigint    | not null, primary key |
 | `album_id`    | integer   | foreign key           |
 | `title`       | string    | not null, indexed     |
@@ -24,7 +24,7 @@
 
 ## `Playlists`
 | column name | data type | details                        |
-|-------------|-----------|--------------------------------|
+|-------------|:---:|--------------------------------|
 | `id`          | bigint    | not null, primary key          |
 | `author_id`   | integer   | not null, indexed, foreign key |
 | `title`       | string    | not null, indexed              |
@@ -34,7 +34,7 @@
 
 ## `Likes`
 | column name | data type | details                        |
-|-------------|-----------|--------------------------------|
+|-------------|:---:|--------------------------------|
 | `id`          | bigint    | not null, primary key          |
 | `liker_id`    | integer   | not null, foreign key, indexed |
 | `media_id`    | integer   | not null, foreign key, indexed |
@@ -44,7 +44,7 @@
 
 ## `Artists`
 | column name | data type | details               |
-|-------------|-----------|-----------------------|
+|-------------|:---:|-----------------------|
 | `id`          |   bigint  | not null, primary key |
 | `name`        |   string  | not null, indexed     |
 | `description` |    text   | not null              |
@@ -53,7 +53,7 @@
 
 ## `Albums`
 | column name    | data type | details                        |
-|----------------|-----------|--------------------------------|
+|----------------|:---:|--------------------------------|
 | `id`             | bigint    | not null, primary key          |
 | `title`          | string    | not null, indexed              |
 | `artist_id`      | integer   | not null, foreign key, indexed |
