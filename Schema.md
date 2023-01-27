@@ -16,6 +16,14 @@
 ## `Songs`
 
 ## `Playlists`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| author_id   | integer   | not null, indexed, foreign key |
+| title       | string    | not null, indexed              |
+| public      | boolean   | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
 
 ## `Likes`
 | column name | data type | details                        |
