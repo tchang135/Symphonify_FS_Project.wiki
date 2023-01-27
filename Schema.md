@@ -103,5 +103,5 @@
 * index on `title` 
 * index on `artist_id, unique: true`
 * `artist_id` references `artists` 
-* `belong_to artist`
+* `belongs_to artist`
 * `has_many likes`
