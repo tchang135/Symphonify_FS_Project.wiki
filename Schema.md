@@ -34,10 +34,10 @@
 * index on `artist_id`
 * `artist_id` references `artists`
 * `album_id` references `albums`
-* `belongs_to users` 
-* `belongs_to playlists`
-* `belongs_to artists` 
-* `belongs_to albums`
+* `belongs_to user` 
+* `belongs_to playlist`
+* `belongs_to artist` 
+* `belongs_to album`
 
 ## `playlists`
 | column name | data type | details                        |
@@ -48,6 +48,13 @@
 | `public`      | boolean   | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
+
+* index on `author_id`
+* index on `title` 
+* `author_id` references `artists` 
+* belongs_to `user`
+* has_many 'songs' 
+* has_many 'likes' 
 
 ## `likes`
 | column name | data type | details                        |
