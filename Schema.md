@@ -73,9 +73,9 @@
 * `media_id` references `[songs, playlists, albums]`
 * `belongs_to user` 
 * `belongs_to playlist` 
-* `belongs_to songs` 
-* `belongs_to artists` 
-* `belongs_to albums`
+* `belongs_to song` 
+* `belongs_to artist` 
+* `belongs_to album`
 
 ## `artists`
 | column name | data type | details               |
@@ -85,6 +85,11 @@
 | `description` |    text   | not null              |
 | `created_at`  |  datetime | not null              |
 | `updated_at`  |  datetime | not null              |
+
+* index on `name` 
+* `has_many songs` 
+* `has_many albums`
+* `has_many likes`  
 
 ## `albums`
 | column name    | data type | details                        |
