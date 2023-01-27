@@ -105,3 +105,4 @@
 * `artist_id` references `artists` 
 * `belongs_to artist`
 * `has_many likes`
+* `has_many songs`
