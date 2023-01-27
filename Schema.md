@@ -75,7 +75,6 @@
 * `belongs_to user` 
 * `belongs_to playlist` 
 * `belongs_to song` 
-* `belongs_to artist` 
 * `belongs_to album`
 
 ## `artists`
@@ -90,7 +89,6 @@
 * index on `name` 
 * `has_many songs` 
 * `has_many albums`
-* `has_many likes`  
 
 ## `albums`
 | column name    | data type | details                        |
