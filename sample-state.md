@@ -39,25 +39,31 @@
         id: 6, 
         title: "Happy Songs",
         author_id: 1,
-        public: true
+        public: true,
+        songIds: [...]
       },
       7: {
         id: 7, 
         title: "Sad Songs",
         author_id: 2,
-        public: false
+        public: false,
+        songIds: [...]
       }
     },
     artists: {
       12: {
         id: 12, 
         name: "Harry Styles",
-        Description: "I was part of One Direction"
+        Description: "I was part of One Direction",
+        albumIds: [...],
+        songIds: [...]
       },
       16: {
         id: 16, 
         name: "Metro Boomin",
-        Description: "I make rap music"
+        Description: "I make rap music",
+        albumIds: [...],
+        songIds: [...]
       }
     },
     albums: {
@@ -65,13 +71,15 @@
         id: 9, 
         title: "Harry's House",
         artist_id: 12,
-        published_date: "05/20/2022"
+        published_date: "05/20/2022",
+        songIds: [...]
       },
       20: {
         id: 20, 
         title: "Heroes and Villains",
         artist_id: 16,
-        published_date: "12/02/2022"
+        published_date: "12/02/2022",
+        songIds: [...]
       }
     } 
   },
