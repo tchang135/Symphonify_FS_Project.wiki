@@ -38,7 +38,7 @@
       6: {
         id: 6, 
         title: "Happy Songs",
-        author_id: 2,
+        author_id: 1,
         public: true
       },
       7: {
