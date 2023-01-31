@@ -5,4 +5,5 @@ Welcome to the Symphonify_FS_Project wiki!
 
 * [Feature List](https://github.com/tchang135/Spotify_FS_Project/wiki/Feature-List)
 * [Schema](https://github.com/tchang135/Symphonify_FS_Project/wiki/Schema)
+* [Sample_State](https://github.com/tchang135/Symphonify_FS_Project/wiki/sample-state)
 
