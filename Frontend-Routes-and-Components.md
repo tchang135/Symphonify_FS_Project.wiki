@@ -14,7 +14,7 @@
   - `artistShow`
 
 *`/album/:albumId` 
-  ` `albumShow`
+  - `albumShow`
 
 *`/playlists/new`
   - `playlistForm`
