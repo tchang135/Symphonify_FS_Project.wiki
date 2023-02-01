@@ -16,7 +16,6 @@
 * `GET /api/songs` - return all songs 
 
 ## `Playlists` 
-Playlists
 * `GET /api/playlists/` - return all playlists
 * `GET /api/playlists/:playlist_id` - returns playlist's show page
 * `POST /api/playlists` - create a new playlist
