@@ -23,3 +23,10 @@ Playlists
 * `PATCH /api/playlists/:playlist_id` - update a playlist
 * `DELETE /api/playlists/:playlist_id` - delete a playlist
 
+## `Artists`
+* `GET /api/artists` - return all artists
+* `GET /api/artists/:artist_id` - return a specific artist
+
+## `Albums`
+* `GET /api/albums` - return all albums
+* `GET /api/albums/:album_id` - return single album
