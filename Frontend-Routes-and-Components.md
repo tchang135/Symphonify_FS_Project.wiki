@@ -1,7 +1,7 @@
 *`/login`
-  -`sessionForm`
+  - `sessionForm`
 *`/signUp`
-  -`sessionForm`
+  - `sessionForm`
 *`/search`
   -`searchForm`
 *`/user/:userId`
