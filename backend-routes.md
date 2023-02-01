@@ -8,12 +8,12 @@
 * `GET /api/users` - return all users 
 
 ## `Session`
-*`GET /api/session` - retrieve current user
-*`POST /api/session` - login a user
-*`DELETE /api/session` - logout a user
+* `GET /api/session` - retrieve current user
+* `POST /api/session` - login a user
+* `DELETE /api/session` - logout a user
 
 ## `Songs` 
-*`GET /api/songs` - return all songs 
+* `GET /api/songs` - return all songs 
 
 ## `Playlists` 
 Playlists
