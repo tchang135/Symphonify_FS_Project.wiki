@@ -24,7 +24,7 @@
 * `DELETE /api/playlists/:playlist_id` - delete a playlist
 
 ## `Likes` 
-*` POST /api/songs/:song_id/likes` - like a song
+* `POST /api/songs/:song_id/likes` - like a song
 * `DELETE /api/songs/:song_id/likes` - unlike a song
 * `POST /api/playlists/:playlist_id/likes` - like a playlist
 * `DELETE /api/playlists/:playlist_id/likes` - unlike a playlist
