@@ -1,14 +1,20 @@
 *`/login`
   - `sessionForm`
+
 *`/signUp`
   - `sessionForm`
+
 *`/search`
-  -`searchForm`
+  - `searchForm`
+
 *`/user/:userId`
-  -`userShow`
+  - `userShow`
+
 *`/playlists/new`
-  -`playlistForm`
+  - `playlistForm`
+
 *`/playlist/:playlistId`
-  -`playlistShow` 
+  - `playlistShow` 
+
 *`/playlists/:playlistId/edit`
-  -`playlistEdit`
+  - `playlistEdit`
