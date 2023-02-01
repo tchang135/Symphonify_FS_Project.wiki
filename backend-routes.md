@@ -6,6 +6,7 @@
 ## `Users`
 * `POST /api/users` - sign up a user
 * `GET /api/users` - return all users 
+* `GET /api/users/:user_id` - return a user's page with playlists created by the user
 
 ## `Session`
 * `GET /api/session` - retrieve current user
