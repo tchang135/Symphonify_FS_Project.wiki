@@ -10,6 +10,12 @@
 *`/user/:userId`
   - `userShow`
 
+*`/artist/:artistId`
+  - `artistShow`
+
+*`/album/:albumId` 
+  ` `albumShow`
+
 *`/playlists/new`
   - `playlistForm`
 
