@@ -13,16 +13,23 @@ Symphonify, a Spotify clone, is a music and media streaming platform for artists
 * Media bar at the bottom will not rerender as the user goes through the website
 * Currently playing song will continue to play until the user manually pauses, or changes the song
 
-## 4. Playlist CRUD/ Song CRUD
-* Users, who are logged in, can save songs and add them to a persona library 
-* Users, who are logged in, can create/delete playlists. They can edit the playlist by adding/removing songs. 
+## 4. Playlist CRUD
+* Users, who are logged in, can create/delete playlists
+* Users, who are logged in, can edit the playlist 
 
-## 5. Search Bar 
+## 5. Song CRUD
+* Users, who are logged in, can save songs and add them to a personal library or a playlist
+* Users, who are logged in, can remove songs from their personal library
+
+## 6. Search Bar 
 * Users can search for playlists, songs, or artists
 
-## 6. Follow Other Playlists/Users
+## 7. Production README 
+
+
+## Bonus 
+
+## Follow Other Playlists/Users
 * Users can view/follow playlists created by other users
 * Users can view/find another user's page and follow them
-
-## 7. Production README 
 
