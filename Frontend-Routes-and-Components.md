@@ -1,20 +1,20 @@
-*`/login`
+* `/login`
   - `sessionForm`
 <br>
 
-*`/signUp`
+* `/signUp`
   - `sessionForm`
 <br>
 
-*`/search`
+* `/search`
   - `searchForm`
 <br>
 
-*`/user/:userId`
+* `/user/:userId`
   - `userShow`
 <br>
 
-*`/artist/:artistId`
+* `/artist/:artistId`
   - `artistShow`
   - `/albums` 
     - `albumIndex`
@@ -22,7 +22,7 @@
     - `albumShow`
 <br>
 
-*`/playlists/new`
+* `/playlists/new`
   - `playlistForm`
   - `/playlist/:playlistId`
     - `playlistShow`
