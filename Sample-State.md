@@ -7,17 +7,17 @@
         id: 1, 
         username: "TimC1229",
         name: "Timothy Chang",
-        likedSongs: [...], 
-        likedPlaylists: [...],
-        likedAlbums: [...],
+        likedSongs: [15], 
+        likedPlaylists: [6, 7],
+        likedAlbums: [9],
       },
       2: {
         id: 2, 
         username: "TheGoat6",
         name: "Michael Jordan",
-        likedSongs: [...], 
-        likedPlaylists: [...],
-        likedAlbums: [...],
+        likedSongs: [15, 16], 
+        likedPlaylists: [7],
+        likedAlbums: [9, 20],
       }
     },
     songs: {
@@ -40,15 +40,15 @@
         title: "Happy Songs",
         author_id: 1,
         public: true,
-        songs: [...],
+        songs: [15],
         playlist_photo_url: (...)
       },
       7: {
         id: 7, 
-        title: "Sad Songs",
+        title: "Hype Songs",
         author_id: 2,
         public: false,
-        songs: [...],
+        songs: [16],
         playlist_photo_url: (...)
       }
     },
@@ -57,15 +57,13 @@
         id: 12, 
         name: "Harry Styles",
         Description: "I was part of One Direction",
-        albums: [...],
-        songs: [...]
+        albums: [9]
       },
       16: {
         id: 16, 
         name: "Metro Boomin",
         Description: "I make rap music",
-        albums: [...],
-        songs: [...]
+        albums: [20]
       }
     },
     albums: {
@@ -74,7 +72,7 @@
         title: "Harry's House",
         artist_id: 12,
         published_date: "05/20/2022",
-        songs: [...],
+        songs: [15],
         album_photo_url: (...)
       },
       20: {
@@ -82,7 +80,7 @@
         title: "Heroes and Villains",
         artist_id: 16,
         published_date: "12/02/2022",
-        songs: [...],
+        songs: [16],
         album_photo_url: (...)
       }
     } 
