@@ -1,32 +1,32 @@
 * `/login`
-  - `sessionForm`
+  - `SessionForm`
 <br>
 
 * `/signUp`
-  - `sessionForm`
+  - `SessionForm`
 <br>
 
 * `/search`
-  - `searchForm`
+  - `SearchForm`
 <br>
 
 * `/user/:userId`
-  - `userShow`
+  - `UserShow`
 <br>
 
 * `/artist/:artistId`
-  - `artistShow`
+  - `ArtistShow`
   - `/albums` 
-    - `albumIndex`
+    - `AlbumIndex`
   - `/album/:albumId` 
-    - `albumShow`
+    - `AlbumShow`
 <br>
 
 * `/playlists/new`
-  - `playlistForm`
+  - `PlaylistForm`
   - `/playlist/:playlistId`
-    - `playlistShow`
+    - `PlaylistShow`
   - `/playlists/:playlistId/edit`
-    - `playlistEdit`
+    - `PlaylistEdit`
 <br>
 
