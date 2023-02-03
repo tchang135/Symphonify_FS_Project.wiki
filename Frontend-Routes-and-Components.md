@@ -16,10 +16,10 @@
 
 *`/artist/:artistId`
   - `artistShow`
-<br>
-
-*`/album/:albumId` 
-  - `albumShow`
+  - `/album/:albumId` 
+    - `albumIndex`
+  - `/album/:albumId` 
+    - `albumShow`
 <br>
 
 *`/playlists/new`
