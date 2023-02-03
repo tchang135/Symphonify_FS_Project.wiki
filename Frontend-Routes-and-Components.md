@@ -16,7 +16,7 @@
 
 *`/artist/:artistId`
   - `artistShow`
-  - `/album/:albumId` 
+  - `/albums` 
     - `albumIndex`
   - `/album/:albumId` 
     - `albumShow`
