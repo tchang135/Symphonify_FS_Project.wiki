@@ -24,12 +24,12 @@
 * `DELETE /api/playlists/:playlist_id` - delete a playlist
 
 ## `Likes` 
-* `POST /api/songs/:song_id/likes` - like a song
-* `DELETE /api/songs/:song_id/likes` - unlike a song
-* `POST /api/playlists/:playlist_id/likes` - like a playlist
-* `DELETE /api/playlists/:playlist_id/likes` - unlike a playlist
-* `POST /api/albums/:album_id/likes` - like an album
-* `DELETE /api/albums/:album_id/likes` - unlike an album
+* `POST /api/songs/:song_id/like` - like a song
+* `DELETE /api/songs/:song_id/like` - unlike a song
+* `POST /api/playlists/:playlist_id/like` - like a playlist
+* `DELETE /api/playlists/:playlist_id/like` - unlike a playlist
+* `POST /api/albums/:album_id/like` - like an album
+* `DELETE /api/albums/:album_id/like` - unlike an album
 
 ## `Artists`
 * `GET /api/artists` - return all artists
