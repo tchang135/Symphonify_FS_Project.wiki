@@ -7,62 +7,62 @@
         id: 1, 
         username: "TimC1229",
         name: "Timothy Chang",
-        likedSongs: [15], 
-        likedPlaylists: [6, 7],
-        likedAlbums: [9],
+        LikedSongs: [15], 
+        LikedPlaylists: [6, 7],
+        LikedAlbums: [9],
       },
       2: {
         id: 2, 
         username: "TheGoat6",
         name: "Michael Jordan",
-        likedSongs: [15, 16], 
+        LikedSongs: [15, 16], 
         likedPlaylists: [7],
-        likedAlbums: [9, 20],
+        LikedAlbums: [9, 20],
       }
     },
     songs: {
       15: {
         id: 15, 
         title: "As It Was",
-        artist_id: 12,
-        album_id: 9
+        ArtistId: 12,
+        AlbumId: 9
       },
       16: {
         id: 16, 
         title: "Superhero",
-        artist_id: 16,
-        album_id: 20
+        ArtistId: 16,
+        AlbumId: 20
       }
     },
     playlists: {
       6: {
         id: 6, 
         title: "Happy Songs",
-        author_id: 1,
+        AuthorId: 1,
         public: true,
         songs: [15],
-        playlist_photo_url: (...)
+        PlaylistPhotoUrl: (...)
       },
       7: {
         id: 7, 
         title: "Hype Songs",
-        author_id: 2,
+        AuthorId: 2,
         public: false,
         songs: [16],
-        playlist_photo_url: (...)
+        PlaylistPhotoUrl: (...)
       }
     },
     artists: {
       12: {
         id: 12, 
         name: "Harry Styles",
-        Description: "I was part of One Direction",
+        description: "I was part of One Direction",
         albums: [9]
       },
       16: {
         id: 16, 
         name: "Metro Boomin",
-        Description: "I make rap music",
+        description: "I make rap music",
         albums: [20]
       }
     },
@@ -70,18 +70,18 @@
       9: {
         id: 9, 
         title: "Harry's House",
-        artist_id: 12,
-        published_date: "05/20/2022",
+        ArtistId: 12,
+        PublishedDate: "05/20/2022",
         songs: [15],
-        album_photo_url: (...)
+        AlbumPhotoUrl: (...)
       },
       20: {
         id: 20, 
         title: "Heroes and Villains",
-        artist_id: 16,
-        published_date: "12/02/2022",
+        ArtistId: 16,
+        PublishedDate: "12/02/2022",
         songs: [16],
-        album_photo_url: (...)
+        AlbumPhotoUrl: (...)
       }
     } 
   },
@@ -91,7 +91,7 @@
   },
   errors: {
     login: ["Username or Password was incorrect, please try again"],
-    searchBar: ["The entity you searched could not be found, please try again"],
+    SearchBar: ["The entity you searched could not be found, please try again"],
   },
   session: { currentUserId: 1 }
   } 
