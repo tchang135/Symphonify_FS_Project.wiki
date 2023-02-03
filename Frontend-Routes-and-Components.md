@@ -24,11 +24,9 @@
 
 *`/playlists/new`
   - `playlistForm`
+  - `/playlist/:playlistId`
+    - `playlistShow`
+  - `/playlists/:playlistId/edit`
+    - `playlistEdit`
 <br>
 
-*`/playlist/:playlistId`
-  - `playlistShow` 
-<br>
-
-*`/playlists/:playlistId/edit`
-  - `playlistEdit`
